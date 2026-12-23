@@ -198,6 +198,8 @@ Use `--train-only` to skip the final example evaluation. Resume with the same wo
 
 ## Feeder, data and verification
 
+**Residential load and PV generation.** We used the **July 2011–June 2012** records from *Ausgrid Solar Home Electricity Data*. The dataset covers 300 households in and around Sydney, Australia. We interpolated the half-hourly load and PV generation profiles to **5-minute intervals** to match the fast control step, yielding 288 time steps per day. [Ratnam et al.](https://doi.org/10.1080/14786451.2015.1100196) describe the original dataset.
+
 [123nodedata2.xlsx](data/123nodedata2.xlsx) defines the network and 109 daily profiles in seven sheets. `Line`, `Bus` and `Sub` specify 122 branches, 123 buses and a 100 kVA / 4.16 kV base. `Gen`, `CBs` and `Store` describe the devices. `Day` assigns 10 days to training, 4 to validation and 95 to testing. Test day IDs run from 270 to 364, including clear day 275 and variable day 271. All inverters share one normalized PV profile.
 
 | Component | Role |
