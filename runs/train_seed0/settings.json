@@ -1,0 +1,41 @@
+{
+  "seed": 0,
+  "episodes": 300,
+  "eval_every": 10,
+  "config": {
+    "lr_actor": 0.001,
+    "lr_critic": 0.001,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "slow_capacity": 50,
+    "slow_batch": 10,
+    "fast_capacity": 1000,
+    "fast_batch": 64,
+    "temperature": 1.0,
+    "grad_clip": 0.5,
+    "actor_penalty": 0.001,
+    "device": "cpu"
+  },
+  "flow": "RadialAC",
+  "train_days": [
+    3,
+    12,
+    42,
+    43,
+    51,
+    60,
+    79,
+    138,
+    158,
+    213
+  ],
+  "validation_days": [
+    243,
+    249,
+    266,
+    242
+  ],
+  "data_hash": "47fcca145b6c30f9aefa6ac16d9fbb8e7272148dfb9e73c04bda59e998965783",
+  "torch": "2.9.0a0+145a3a7bda.nv25.10",
+  "numpy": "2.1.0"
+}

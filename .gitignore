@@ -1,0 +1,28 @@
+# Local Python and editor state
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+.ipynb_checkpoints/
+*.tmp
+.DS_Store
+Thumbs.db
+~$*.xlsx
+gurobi.lic
+gurobi.log
+
+# Keep the supplied reference runs. Ignore new experiments by default.
+/runs/*
+!/runs/seed0/
+!/runs/train_seed0/
+!/runs/gurobi/
+/runs/seed0/eval_*/
+/runs/gurobi/seed0/eval_*/
+/runs/train_seed0/eval_*_gurobi/
+/runs/**/tb/

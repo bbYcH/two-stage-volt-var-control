@@ -1,0 +1,7 @@
+# CPU evaluation environment for the 95-day report (Python 3.12).
+numpy==1.26.4
+scipy==1.16.1
+openpyxl==3.1.5
+torch==2.8.0
+# Optional JIT acceleration for the AC sweep
+numba==0.61.2

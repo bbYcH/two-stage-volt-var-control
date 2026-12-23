@@ -1,0 +1,38 @@
+{
+  "episode": 60,
+  "seed": 0,
+  "validation": -0.9218575483306797,
+  "workbook_values": "47fcca145b6c30f9aefa6ac16d9fbb8e7272148dfb9e73c04bda59e998965783",
+  "flow": "RadialAC",
+  "days": 2,
+  "time_steps": 576,
+  "bus_samples": 70848,
+  "days_improved": 2,
+  "baseline": {
+    "rmse": 0.020122161042981965,
+    "mean_daily_rmse": 0.020121723679001544,
+    "mae": 0.016734330935056857,
+    "min_v": 0.9513215640993856,
+    "max_v": 1.019544814462288,
+    "violation_count": 0,
+    "violation_pct": 0.0,
+    "mean_reward": -14.34322595516637,
+    "mean_ess_throughput_kwh": 0.0,
+    "mean_end_energy_kwh": 1200.0,
+    "mean_inference_ms": 0.0
+  },
+  "control": {
+    "rmse": 0.005181335414963118,
+    "mean_daily_rmse": 0.005180731680020001,
+    "mae": 0.0042003323706964945,
+    "min_v": 0.9825690093649609,
+    "max_v": 1.017269409081374,
+    "violation_count": 0,
+    "violation_pct": 0.0,
+    "mean_reward": -0.9510010882356028,
+    "mean_ess_throughput_kwh": 3155.1338849598933,
+    "mean_end_energy_kwh": 1017.2262171535596,
+    "mean_inference_ms": 13.260594569146633
+  },
+  "rmse_drop_pct": 74.25060159345946
+}
